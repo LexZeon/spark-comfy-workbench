@@ -1,0 +1,12 @@
+{
+  "template_only": true,
+  "comfy_root": "<SPARKAI_ROOT>/ComfyUI",
+  "creative_python": "<SPARKAI_ROOT>/envs/creative/Scripts/python.exe",
+  "phase1_completion": {
+    "path": "FILL actual new phase1 v2 completion report",
+    "sha256": "FILL"
+  },
+  "runtime_timeout_seconds": 14400,
+  "scan_workers": 8,
+  "notes": "Create a reviewed private config copy. No phase2 execution until actual24+25 success and canonical pacing coverage. Default template only permits --phase plan."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "OnomaAIResearch/Illustrious-XL-v2.0",
+  "sha": "69459c1fe6f46db41ab31e6114f05acc0e06bcaa",
+  "cardData": {
+    "license": "creativeml-openrail-m"
+  },
+  "siblings": [
+    {
+      "rfilename": "Illustrious-XL-v2.0.safetensors",
+      "size": 6938040674,
+      "lfs": {
+        "sha256": "c2a1a3eaa13d4c107dc7e00c3fe830cab427aa026362740ea094745b3422a331",
+        "size": 6938040674,
+        "pointerSize": 135
+      }
+    }
+  ]
+}

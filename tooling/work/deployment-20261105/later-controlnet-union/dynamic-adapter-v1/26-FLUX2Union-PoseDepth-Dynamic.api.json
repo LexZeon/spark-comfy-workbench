@@ -1,0 +1,202 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "flux2-dev.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "mistral_3_small_flux2_bf16.safetensors",
+      "type": "flux2",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "A blue ceramic vase on a table in soft window light."
+    }
+  },
+  "4": {
+    "class_type": "FluxGuidance",
+    "inputs": {
+      "conditioning": [
+        "3",
+        0
+      ],
+      "guidance": 4.0
+    }
+  },
+  "5": {
+    "class_type": "BasicGuider",
+    "inputs": {
+      "model": [
+        "19",
+        0
+      ],
+      "conditioning": [
+        "19",
+        1
+      ]
+    }
+  },
+  "6": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler"
+    }
+  },
+  "7": {
+    "class_type": "Flux2Scheduler",
+    "inputs": {
+      "steps": 50,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "8": {
+    "class_type": "EmptyFlux2LatentImage",
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    }
+  },
+  "9": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 20261105
+    }
+  },
+  "10": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "9",
+        0
+      ],
+      "guider": [
+        "5",
+        0
+      ],
+      "sampler": [
+        "6",
+        0
+      ],
+      "sigmas": [
+        "7",
+        0
+      ],
+      "latent_image": [
+        "8",
+        0
+      ]
+    }
+  },
+  "11": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "flux2-vae.safetensors"
+    }
+  },
+  "12": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "10",
+        0
+      ],
+      "vae": [
+        "11",
+        0
+      ]
+    }
+  },
+  "13": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "12",
+        0
+      ],
+      "filename_prefix": "examples/render"
+    }
+  },
+  "15": {
+    "class_type": "JLCFlux2ControlNetLoader",
+    "inputs": {
+      "controlnet_name": "FLUX.2-dev-Fun-Controlnet-Union-2602.safetensors"
+    }
+  },
+  "16": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "SparkAI-Union26-demo-pose.png"
+    }
+  },
+  "17": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "SparkAI-Union26-demo-depth.png"
+    }
+  },
+  "18": {
+    "class_type": "JLCFlux2ControlNetOrchestrator",
+    "inputs": {
+      "controlnet": [
+        "15",
+        0
+      ],
+      "conditioning": [
+        "4",
+        0
+      ],
+      "vae": [
+        "11",
+        0
+      ],
+      "control_image_1": [
+        "16",
+        0
+      ],
+      "slot_count": 2,
+      "strength_1": 0.5,
+      "start_percent_1": 0.0,
+      "end_percent_1": 1.0,
+      "diagnostics": true,
+      "control_image_2": [
+        "17",
+        0
+      ],
+      "strength_2": 0.5,
+      "start_percent_2": 0.0,
+      "end_percent_2": 1.0,
+      "strength_3": 0.5,
+      "start_percent_3": 0.0,
+      "end_percent_3": 1.0,
+      "strength_4": 0.5,
+      "start_percent_4": 0.0,
+      "end_percent_4": 1.0
+    }
+  },
+  "19": {
+    "class_type": "SparkAIJLCFlux2DynamicAdapter",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "conditioning": [
+        "18",
+        0
+      ]
+    }
+  }
+}

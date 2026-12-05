@@ -1,0 +1,192 @@
+{
+  "repo": "Damkohler/JLC-Flux2-ControlNet",
+  "revision": "3de82c9acb8b10ae58451e129845fbc673ecbf52",
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1081,
+      "sha256": "261ce155027e14e4862b34c08c11f0ce35dda7fbf2447504fd1154b7bed8ed5c",
+      "git_blob_sha1": "482e2be417cab0e2e5c774187009fcab4ba96209"
+    },
+    {
+      "path": "README.md",
+      "size": 23370,
+      "sha256": "09f1bf8847a3cbacadfa1789975571a3bb1e69e2969d9148a7ab6ac6bc4622ba",
+      "git_blob_sha1": "4de3408c83a9f07f8fd242c66a45c72fafc246f1"
+    },
+    {
+      "path": "__init__.py",
+      "size": 7090,
+      "sha256": "866ecddc3605a9b337e6633ef3fcacc042cad17b268eff2b730cf02251fae3c6",
+      "git_blob_sha1": "e8b2e96b98b5fed76f3abae5131b41f20d2eaf63"
+    },
+    {
+      "path": "jlc_flux2_controlnet/composition.py",
+      "size": 8386,
+      "sha256": "db1af2c6cd0ce1aa919aa9826f244ec9f42a40746c136c9ad73d2131424593af",
+      "git_blob_sha1": "4cd07faeffb4f47a823eea37b4a2208ffc29e504"
+    },
+    {
+      "path": "jlc_flux2_controlnet/conditioning_cache_prep_helpers.py",
+      "size": 14968,
+      "sha256": "030dbd0aa751573866dd42ec60dbf13b68d50697fc667d68622b67c4f19a4a7a",
+      "git_blob_sha1": "3d2bf6d634f017820bda9bd1066dff651bb4aba3"
+    },
+    {
+      "path": "jlc_flux2_controlnet/constants.py",
+      "size": 371,
+      "sha256": "dd914fb1957893a3a848d870129d1e2b8c019e2b23f72187d6450c18de070858",
+      "git_blob_sha1": "6e1a9593032cb1dba8c45670af00dbb0b5470301"
+    },
+    {
+      "path": "jlc_flux2_controlnet/control.py",
+      "size": 20958,
+      "sha256": "3402fdf355a6a24d18926ff612d5caa76bf79f704164f75aa3319a2ccf2d2bff",
+      "git_blob_sha1": "c86ae24bbe9777ab7aa813f6aa8977b57f594f34"
+    },
+    {
+      "path": "jlc_flux2_controlnet/hint_latent_cache.py",
+      "size": 19613,
+      "sha256": "91a74b4defab1efbc893f18f238ca6c56a64e5b80068beed0c4046e7e68abdce",
+      "git_blob_sha1": "0810471c1a0b2592d0c7f729e92390738b46e2b2"
+    },
+    {
+      "path": "jlc_flux2_controlnet/hooks.py",
+      "size": 13726,
+      "sha256": "7b37558ba5ace662dc633e21a792024b6a1f281eb93ed2e2eee32851e583ccbe",
+      "git_blob_sha1": "fd4f0875e87839481e08a50136703f9418759b72"
+    },
+    {
+      "path": "jlc_flux2_controlnet/inpaint_context_cache.py",
+      "size": 21870,
+      "sha256": "02f31ba15769e8b066ca7e3f590fefd238bff66d2a461231425ec985da875dbd",
+      "git_blob_sha1": "685297d38e67e40ed05571c6ca2fc2b7ea6e5e2f"
+    },
+    {
+      "path": "jlc_flux2_controlnet/inpaint_control.py",
+      "size": 18618,
+      "sha256": "89299f7cc1d202cff7d5e43cacd108efffd602008e6026e89fa5a94e86318031",
+      "git_blob_sha1": "f578a0a8cbd39b7b20af6d9e9e4b327bb419fe57"
+    },
+    {
+      "path": "jlc_flux2_controlnet/loader.py",
+      "size": 29220,
+      "sha256": "0227f904c4446b4861d84041d6f746fb8821535769c4d4b4f03094b6e7c15823",
+      "git_blob_sha1": "add056954051d34db96426cbd81ad7eea506b26a"
+    },
+    {
+      "path": "jlc_flux2_controlnet/model.py",
+      "size": 13462,
+      "sha256": "4909c7c31961142ff9e5c1a14204d3d7afce343d42951d41b5310a3153042998",
+      "git_blob_sha1": "3386d406867b0f4c03db67a0389eaf0ee9605223"
+    },
+    {
+      "path": "jlc_flux2_controlnet/reference_latent_cache.py",
+      "size": 18056,
+      "sha256": "f302ef172934210f720d399c0e2f65ad4eea11a8bd50d83bb362d6cf39853267",
+      "git_blob_sha1": "0f99cc1caf5b10eaf2c06790766ab91f819edb17"
+    },
+    {
+      "path": "jlc_flux2_controlnet_versions.py",
+      "size": 299,
+      "sha256": "86749bbc1664f36bbd8b7f727e5c4cf3c42a621e1752592959e033b1fa3f4736",
+      "git_blob_sha1": "36fb9f2fe615364aabcfcf1ad13db58264c72fcc"
+    },
+    {
+      "path": "nodes/__init__.py",
+      "size": 58,
+      "sha256": "8d5aa893a2445901b184c9ecf32ab3e712e5b27b0f0708dbcdbf3dfd9226369c",
+      "git_blob_sha1": "cd77be427ef0481f42672f814ffc1097e2c4bba3"
+    },
+    {
+      "path": "nodes/jlc_conditional_save_image_node.py",
+      "size": 11468,
+      "sha256": "bea0cd9367f12b80715ab4a48e096dcbbfdc9f25caabd0237677a436552c53ef",
+      "git_blob_sha1": "0f3cfbe9595a338b8e3f2875da9b7fd5c2fd660d"
+    },
+    {
+      "path": "nodes/jlc_flux2_conditioning_cache_prep_node.py",
+      "size": 26458,
+      "sha256": "750caaed910423769432fe85229d0357b1e71dd8bdbc788d597dcac1ef67e981",
+      "git_blob_sha1": "dff31613037defca3fe867ed4dbe632d308dc363"
+    },
+    {
+      "path": "nodes/jlc_flux2_controlnet_apply_node.py",
+      "size": 9461,
+      "sha256": "63eb2d3fa8f173c421615afea09edad10fd6680ced97ac07d714b5c8c9eb478e",
+      "git_blob_sha1": "c2677e553d3b9df7359206fd70979469b9470fab"
+    },
+    {
+      "path": "nodes/jlc_flux2_controlnet_inpaint_adapter_node.py",
+      "size": 16171,
+      "sha256": "5a1974f29c0ccfc46ab99f97e61a7b999506ca08cf1bff9f5e5b50393ec50ecc",
+      "git_blob_sha1": "efc96c1963e9c04f4473405d10755e4d141c31d7"
+    },
+    {
+      "path": "nodes/jlc_flux2_controlnet_loader_node.py",
+      "size": 12712,
+      "sha256": "975acc9a65550fa95b80dce0f36c6498b8f467305ceb8a84a9149072a0f87422",
+      "git_blob_sha1": "46f0ee4cd9021568f2780b45f8f0335b5b5cdc87"
+    },
+    {
+      "path": "nodes/jlc_flux2_controlnet_orchestrator_node.py",
+      "size": 26124,
+      "sha256": "e872f6f5965fa0d577611232f075c5a616cf5ea34dd9137df7c874de398a821b",
+      "git_blob_sha1": "5b7796155ac5969ed3c12503088c8acdaee97d1f"
+    },
+    {
+      "path": "nodes/jlc_flux2_hint_latent_cache_prep_node.py",
+      "size": 12853,
+      "sha256": "cd034342fff3875bd28ff53546833322811c57b85c53cebcd3302442201cf339",
+      "git_blob_sha1": "266627547cfe7e75ae369c723d3d85d648a669af"
+    },
+    {
+      "path": "nodes/jlc_flux2_inpaint_context_cache_prep_node.py",
+      "size": 8860,
+      "sha256": "bd4dcae076d32f0bdfda9dfce86e9325b6de50c0afcfac7b4117fea74c6fc748",
+      "git_blob_sha1": "f6ca7412ca3a9f664b04de96979fd7ba3c129423"
+    },
+    {
+      "path": "nodes/jlc_flux2_reference_image_orchestrator_node.py",
+      "size": 22737,
+      "sha256": "851c66917f3c7fefa3d03ab5e0a83e7e0cdf0b317490a1ebffdfc9d002e51919",
+      "git_blob_sha1": "30410be6401cfd276510b8209fc8dfe838fba8ca"
+    },
+    {
+      "path": "nodes/jlc_flux2_reference_latent_cache_prep_node.py",
+      "size": 12600,
+      "sha256": "058835ad279723e7a6d8059a94b55a67eec9e330cd745326bad81e03d8cc8d30",
+      "git_blob_sha1": "fa57401d511f855276722a5d946dfa45c8ac0b02"
+    },
+    {
+      "path": "pyproject.toml",
+      "size": 1911,
+      "sha256": "2074724fd352f0126ed5f4a6d67a66bab9dc037ca521afe6bf9e673cab9fa44d",
+      "git_blob_sha1": "8c8f183efb3659d6f8f6b9ba20b20c1b95704cb6"
+    },
+    {
+      "path": "web/jlc_flux2_conditioning_cache_prep.js",
+      "size": 10815,
+      "sha256": "0a4ff45db425d7d87e0717f7ef255cde5f5797dd470b140bc5c5bc59e8e6ee47",
+      "git_blob_sha1": "5feca21e3e49e57261d9fb35777354c7f5e70bab"
+    },
+    {
+      "path": "web/jlc_flux2_controlnet_icons.js",
+      "size": 2423,
+      "sha256": "f3d83036d7bfb861b197cb80cfb9d55fcae3d3aa40bf365b2732293ec2277972",
+      "git_blob_sha1": "9dde6bff73356534a1862cbcf96f6d1b25a11b98"
+    },
+    {
+      "path": "web/jlc_flux2_dynamic_slots.js",
+      "size": 10861,
+      "sha256": "3a41eac64ae67f021362cd9eb8674e9cc089c1c54ed6d2bd2098aa50904728b6",
+      "git_blob_sha1": "ed421ed5d210d8bb02e94fddc20dff261a8c535d"
+    },
+    {
+      "path": "web/assets/icons/jlc-comfyui-nodes_Logo-Dark-0128.png",
+      "size": 6973,
+      "sha256": "61f21f555e067d3842d73f26fc2d2b7bc3f4b950f9596b4f3ff6d44dec6455b7",
+      "git_blob_sha1": "a63a0ac8bca5d76b674d6e2b1b895b425ca9d82d"
+    }
+  ]
+}

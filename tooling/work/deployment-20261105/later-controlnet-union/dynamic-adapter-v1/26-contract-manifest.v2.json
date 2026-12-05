@@ -1,0 +1,139 @@
+{
+  "status": "prepared_not_generated",
+  "task": "union26",
+  "planned_only": true,
+  "generator": {
+    "path": "work/deployment-20261105/later-controlnet-union/dynamic-adapter-v1/prepare_dynamic26.py",
+    "sha256": "638e4b200603f0c5e98ed9dece5a86b12aef4e1244424678dc19670687547140"
+  },
+  "source24": {
+    "ui": "work/deployment-20261105/flux2/24-顶级写实生图（FLUX.2-Dev）（无损无审）.json",
+    "ui_sha256": "3206a6da6ba5f5aa0eb7a5b6adea30e0e72d78bc138825106da6b1ef8fe4ed03",
+    "api": "work/deployment-20261105/flux2/24-FLUX2Dev.api.json",
+    "api_sha256": "810658617a2d65c8246b7585d4a3d0063eb1e96a5f9c55780fc3fdd2d28dd855",
+    "preserved": true
+  },
+  "model": {
+    "repo": "alibaba-pai/FLUX.2-dev-Fun-Controlnet-Union",
+    "revision": "b3dcd7836a0e926248dac3ccba8fc0853495764b",
+    "remote_path": "FLUX.2-dev-Fun-Controlnet-Union-2602.safetensors",
+    "size": 8232506680,
+    "sha256": "516532a885d12ae84bb3c6b24ef4816ac05ffa1c9c7b93476f74652eb0a7a794",
+    "header_length": 9520,
+    "header_sha256": "99d8e4b2efacd0715d98c59b0c15fe528cab28bafdc05531d569a8d3413165ed",
+    "tensor_count": 76
+  },
+  "JLC": {
+    "revision": "3de82c9acb8b10ae58451e129845fbc673ecbf52",
+    "manifest": "work/deployment-20261105/later-controlnet-union/JLC-source-snapshot-manifest.json",
+    "manifest_sha256": "46137fa71d57e68ef868657cec74a9561ffccc28621a24ca950bbcb6dae13dff",
+    "files": 31,
+    "bytes": 403573
+  },
+  "ui": "work/deployment-20261105/later-controlnet-union/dynamic-adapter-v1/26-姿态与深度双控制生图（FLUX.2-Dev）（无损无审）.json",
+  "ui_sha256": "f649509926c2e5b8fdb67ae5d1649b4d986ffa28b2870564a01e24c1e5758a9f",
+  "api": "work/deployment-20261105/later-controlnet-union/dynamic-adapter-v1/26-FLUX2Union-PoseDepth-Dynamic.api.json",
+  "api_sha256": "0b6eadf138743c6129026bd24ded3e16d8c45d160fdb25971a71f4d13248b5a1",
+  "maps": [
+    {
+      "path": "work/deployment-20261105/later-controlnet-union/demo-inputs/SparkAI-Union26-demo-pose.png",
+      "filename": "SparkAI-Union26-demo-pose.png",
+      "size": 12226,
+      "sha256": "3f376158959e20da232a3426db7e03a99d1b98765fcb809a65a2c96a38492e54",
+      "width": 1024,
+      "height": 1024,
+      "channels": "RGB",
+      "synthetic": true,
+      "not_ML_preprocessed": true,
+      "purpose": "COCO18 colored pose coordinates"
+    },
+    {
+      "path": "work/deployment-20261105/later-controlnet-union/demo-inputs/SparkAI-Union26-demo-depth.png",
+      "filename": "SparkAI-Union26-demo-depth.png",
+      "size": 13075,
+      "sha256": "4149ff3b7154eefc12bb499ac117302487318fdb8b7725cf265959fc97988518",
+      "width": 1024,
+      "height": 1024,
+      "channels": "RGB",
+      "synthetic": true,
+      "not_ML_preprocessed": true,
+      "purpose": "nonmetric grayscale depth drawing"
+    }
+  ],
+  "branches": [
+    {
+      "semantic": "pose",
+      "LoadImage_node": "16",
+      "image_input": "image",
+      "filename": "SparkAI-Union26-demo-pose.png",
+      "map_sha256": "3f376158959e20da232a3426db7e03a99d1b98765fcb809a65a2c96a38492e54",
+      "orchestrator_node": "18",
+      "control_input": "control_image_1",
+      "strength_key": "strength_1",
+      "start_key": "start_percent_1",
+      "end_key": "end_percent_1"
+    },
+    {
+      "semantic": "depth",
+      "LoadImage_node": "17",
+      "image_input": "image",
+      "filename": "SparkAI-Union26-demo-depth.png",
+      "map_sha256": "4149ff3b7154eefc12bb499ac117302487318fdb8b7725cf265959fc97988518",
+      "orchestrator_node": "18",
+      "control_input": "control_image_2",
+      "strength_key": "strength_2",
+      "start_key": "start_percent_2",
+      "end_key": "end_percent_2"
+    }
+  ],
+  "slot_count": 2,
+  "shared_ControlNet_loader_node": "15",
+  "api_nodes": 18,
+  "ui_nodes": 19,
+  "links": 19,
+  "same_Mistral_VAE_full_FLUX2_as24": true,
+  "runtime_dtype": "unknown_not_executed",
+  "GPU_submissions": 0,
+  "active_publish_performed": false,
+  "schema_version": 2,
+  "previous_contract": {
+    "path": "work/deployment-20261105/later-controlnet-union/26-contract-manifest.json",
+    "sha256": "5dbda97ebe42d50383898670c9d537645f079952169f657077c1d9e242df7495"
+  },
+  "previous_api": {
+    "path": "work/deployment-20261105/later-controlnet-union/26-FLUX2Union-PoseDepth.api.json",
+    "sha256": "565632c7d560e8fe48242606e1358bc1387c17977c0231460e7014fcfb773854"
+  },
+  "previous_ui": {
+    "path": "work/deployment-20261105/later-controlnet-union/26-姿态与深度双控制生图（FLUX.2-Dev）（无损无审）.json",
+    "sha256": "a001f76ddc6deb4fd4d0a14097a615123426c33af4897277430c06ce2a42c27e"
+  },
+  "first_failed_prompt_id": "81ae5388-f4b4-5588-9bdd-dc7d37570e41",
+  "dynamic_adapter": {
+    "node_id": "19",
+    "class_type": "SparkAIJLCFlux2DynamicAdapter",
+    "source": {
+      "path": "work/deployment-20261105/later-controlnet-union/dynamic-adapter-v1/SparkAI_JLCFlux2DynamicAdapter/__init__.py",
+      "sha256": "4cba097c4934fb4013a0c6f712757e35aa25376187b94ecd4bfc77e2c241664d"
+    },
+    "MODEL_input": [
+      "1",
+      0
+    ],
+    "conditioning_input": [
+      "18",
+      0
+    ],
+    "guider_node": "5",
+    "MODEL_output": [
+      "19",
+      0
+    ],
+    "conditioning_output": [
+      "19",
+      1
+    ],
+    "expected_runtime": "unknown_until_real_new26_success",
+    "upstream_JLC_files_unchanged": true
+  }
+}

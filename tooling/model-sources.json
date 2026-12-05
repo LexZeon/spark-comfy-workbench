@@ -1,0 +1,335 @@
+[
+  {
+    "model_path": "checkpoints/Illustrious-XL-v2.0.safetensors",
+    "bytes": 6938040674,
+    "sha256": "c2a1a3eaa13d4c107dc7e00c3fe830cab427aa026362740ea094745b3422a331",
+    "upstream_repo": "OnomaAIResearch/Illustrious-XL-v2.0",
+    "upstream_revision": "69459c1fe6f46db41ab31e6114f05acc0e06bcaa",
+    "source_asset": "Illustrious-XL-v2.0.safetensors"
+  },
+  {
+    "model_path": "checkpoints/ace_step_1.5_turbo_aio.safetensors",
+    "bytes": 10025478736,
+    "sha256": "67b0f43aa5c51c840bd0228e6a935d8ff416ec87e5df2fc0637da17a561252bc",
+    "upstream_repo": "Comfy-Org/ACE-Step-1.5",
+    "upstream_revision": "6707deb277e9e0907fd9c14ce6b6f1d695c6a3fc"
+  },
+  {
+    "model_path": "checkpoints/ltx-2.3-22b-dev.safetensors",
+    "bytes": 46149344974,
+    "sha256": "7ab7225325bc403448ea84b6db2269811a880e5118cd2ee2b6282a93d585016f",
+    "upstream_repo": "Lightricks/LTX-2.3",
+    "upstream_revision": "c1521179de480464f366a98a9d9b2acc4cc097b9",
+    "source_asset": "ltx-2.3-22b-dev.safetensors"
+  },
+  {
+    "model_path": "checkpoints/sd_xl_base_1.0.safetensors",
+    "bytes": 6938078334,
+    "sha256": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b",
+    "upstream_repo": "stabilityai/stable-diffusion-xl-base-1.0",
+    "upstream_revision": "462165984030d82259a11f4367a4eed129e94a7b",
+    "source_asset": "sd_xl_base_1.0.safetensors"
+  },
+  {
+    "model_path": "controlnet/FLUX.2-dev-Fun-Controlnet-Union-2602.safetensors",
+    "bytes": 8232506680,
+    "sha256": "516532a885d12ae84bb3c6b24ef4816ac05ffa1c9c7b93476f74652eb0a7a794",
+    "upstream_repo": "alibaba-pai/FLUX.2-dev-Fun-Controlnet-Union",
+    "upstream_revision": "b3dcd7836a0e926248dac3ccba8fc0853495764b",
+    "source_asset": "FLUX.2-dev-Fun-Controlnet-Union-2602.safetensors"
+  },
+  {
+    "model_path": "diffusion_models/acestep_v1.5_xl_sft_bf16.safetensors",
+    "bytes": 9974719930,
+    "sha256": "3c05ae268353b3540fb1fd7db4fd77ffbda9802ec641b624e15648e030ecf3ce",
+    "upstream_repo": "Comfy-Org/ACE-Step-1.5",
+    "upstream_revision": "6707deb277e9e0907fd9c14ce6b6f1d695c6a3fc"
+  },
+  {
+    "model_path": "diffusion_models/flux-2-klein-4b-nvfp4.safetensors",
+    "bytes": 2460413488,
+    "sha256": "d8c5007b6a3bbbdfd38538bbcef5101a55dfde81894f58d2e3c8701cdef3542b",
+    "upstream_repo": "black-forest-labs/FLUX.2-klein-4b-nvfp4",
+    "upstream_revision": "1db2b2f776c24b76f1122e5f69ab1949fc620068",
+    "source_asset": "flux-2-klein-4b-nvfp4.safetensors"
+  },
+  {
+    "model_path": "diffusion_models/flux2-dev.safetensors",
+    "bytes": 64446596128,
+    "sha256": "6159a3f19f829c8e84ba6e9996b7afaf7c0a5f3428677f5b37445778a320d275",
+    "upstream_repo": "black-forest-labs/FLUX.2-dev",
+    "upstream_revision": "26afe3a78bb242c0a8bb181dcc8937bb16e5c66c",
+    "source_asset": "flux2-dev.safetensors"
+  },
+  {
+    "model_path": "diffusion_models/minimax_h3_fl2va_pruned_bf16.safetensors",
+    "bytes": 40225724176,
+    "sha256": "a32572fb90b5508b201ec7c2eddcc184b13ddfd3c6f6d2cf06a0b46535d541b4",
+    "upstream_repo": "Comfy-Org/MiniMax-H3",
+    "upstream_revision": "e5eb578a89295337b8ff433a035929ce0279e0b6",
+    "source_asset": "diffusion_models/minimax_h3_fl2va_pruned_bf16.safetensors"
+  },
+  {
+    "model_path": "diffusion_models/minimax_h3_ref2va_pruned_bf16.safetensors",
+    "bytes": 40225724176,
+    "sha256": "37c0da793e20ca735272ec2be655f08a2e10f97a3ec8fdfb40f5b39a736ed6fe",
+    "upstream_repo": "Comfy-Org/MiniMax-H3",
+    "upstream_revision": "e5eb578a89295337b8ff433a035929ce0279e0b6",
+    "source_asset": "diffusion_models/minimax_h3_ref2va_pruned_bf16.safetensors"
+  },
+  {
+    "model_path": "diffusion_models/minimax_music3_dit_fp16.safetensors",
+    "bytes": 4914197682,
+    "sha256": "45494a2b6b69af115902ff28eaf54118d19067aa54da01000f3e3efce7ba0e34",
+    "upstream_repo": "Comfy-Org/MiniMax-Music-3",
+    "upstream_revision": "9e364ccd290a401561091fb441ed19cd7de92550"
+  },
+  {
+    "model_path": "diffusion_models/qwen_image_2.1_bf16.safetensors",
+    "bytes": 14230280616,
+    "sha256": "89f4158d066cc33906a199fca85634f766892dd78f49b6698dabf187ac86c4bc",
+    "upstream_repo": "Comfy-Org/Qwen-Image-2.1",
+    "upstream_revision": "0217efd1d9c9452e84f6448903d6e21bfa171ffd",
+    "source_asset": "diffusion_models/qwen_image_2.1_bf16.safetensors"
+  },
+  {
+    "model_path": "diffusion_models/wan2.2_i2v_high_noise_14B_fp16.safetensors",
+    "bytes": 28577914792,
+    "sha256": "c21c21efa368d529a982a7d89dd11d86608b5937cae9a125d0ffe5491918a100",
+    "upstream_repo": "Comfy-Org/Wan-2.2",
+    "upstream_revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04"
+  },
+  {
+    "model_path": "diffusion_models/wan2.2_i2v_low_noise_14B_fp16.safetensors",
+    "bytes": 28577914792,
+    "sha256": "edb89340c8a6fbf1a70e76a839ae01eaf7d289f05ea1ebd6b1a3fc6f533826e9",
+    "upstream_repo": "Comfy-Org/Wan-2.2",
+    "upstream_revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04"
+  },
+  {
+    "model_path": "diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+    "bytes": 9999658848,
+    "sha256": "456f901338bd9eadbded3828b819109a9b68e8a525ca5cf8d0049a69fcfeca1e",
+    "upstream_repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+    "upstream_revision": "5ca2dfecf59320b1d4605b5802e64f77a8676afe"
+  },
+  {
+    "model_path": "embeddings/minimaxh3_art_is_explosion.safetensors",
+    "bytes": 512120,
+    "sha256": "00e8679c77ce1fc3fd3accb67bc4db56d626b6b27609797504ab00e2b997145f",
+    "upstream_repo": "Comfy-Org/MiniMax-H3",
+    "upstream_revision": "e5eb578a89295337b8ff433a035929ce0279e0b6",
+    "source_asset": "embeddings/minimaxh3_art_is_explosion.safetensors"
+  },
+  {
+    "model_path": "latent_upscale_models/ltx-2.3-spatial-upscaler-x2-1.1.safetensors",
+    "bytes": 995743560,
+    "sha256": "5f416311fa8172b65af67530758964708d29a317b830d689a51143b7f91913ed",
+    "upstream_repo": "Lightricks/LTX-2.3",
+    "upstream_revision": "c1521179de480464f366a98a9d9b2acc4cc097b9",
+    "source_asset": "ltx-2.3-spatial-upscaler-x2-1.1.safetensors"
+  },
+  {
+    "model_path": "loras/flux_uncensored_v1.safetensors",
+    "bytes": 39763904,
+    "sha256": "02edc4e776a347934f54115ec28f82c7e1f34d5de40a6ede596c5a0969a54b5b",
+    "upstream_repo": "salomonsky/flux-lora-uncensored",
+    "upstream_revision": "a9fb062d29202921c9add5576d78d73ab54c8b46",
+    "source_asset": "flux-lora-uncensored.safetensors"
+  },
+  {
+    "model_path": "loras/ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors",
+    "bytes": 2741024390,
+    "sha256": "31e0c0195fb841bf31af78e8b60858f489e87ddcea4a5239abc80943da65e3ac",
+    "upstream_repo": "Comfy-Org/ltx-2.3",
+    "upstream_revision": "f20f3a54378001e5e6d642acc84719cc78addf4b",
+    "source_asset": "split_files/loras/ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors"
+  },
+  {
+    "model_path": "loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+    "bytes": 1956193000,
+    "sha256": "2339acdf19bfe123f46b971ea35d367a84adb85de43627e1eceafa5a5b2b111e",
+    "upstream_repo": "Comfy-Org/MiniMax-H3",
+    "upstream_revision": "e5eb578a89295337b8ff433a035929ce0279e0b6",
+    "source_asset": "loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors"
+  },
+  {
+    "model_path": "loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+    "bytes": 1226977424,
+    "sha256": "d176c808d6fc461999b68e321efcb7501b20b8c3797523ed0df14f7d1deff11e",
+    "upstream_repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+    "upstream_revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
+    "source_asset": "split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors"
+  },
+  {
+    "model_path": "loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+    "bytes": 1226977424,
+    "sha256": "024f21de095bc8fad9809ded3e9e49a2e170dcf27075da8145ba7d60d8aab7f9",
+    "upstream_repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+    "upstream_revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
+    "source_asset": "split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors"
+  },
+  {
+    "model_path": "text_encoders/gemma_3_12B_it.safetensors",
+    "bytes": 24379469154,
+    "sha256": "bdf94a4b0c598ac41ffc3266646d715b8fff27f41ba747419abeec53a5e9822f",
+    "upstream_repo": "huihui-ai/gemma-3-12b-it-abliterated",
+    "upstream_revision": "33b9e7402b3d8b396afdd9a3cfcefe391bf7a696",
+    "source_asset": "local-derived:gemma_3_12B_huihui_abliterated_bf16.safetensors",
+    "baseline": {
+      "repo": "Comfy-Org/ltx-2",
+      "revision": "ccde4ba417d7900669fd56dd292a883cee11ff37",
+      "remote_path": "split_files/text_encoders/gemma_3_12B_it.safetensors",
+      "sha256": "56eaa964a0d9325d2dc9ecaf7759bfaf0fac78ae36c789bed6e03e275a3729ec",
+      "size": 24379468890
+    }
+  },
+  {
+    "model_path": "text_encoders/minimax_music3_text_encoder_bf16.safetensors",
+    "bytes": 18472478038,
+    "sha256": "9805d045978ce917cd1e6327b5cd8b85df1a46e4c69b61c9acf3eb29891c3958",
+    "upstream_repo": "Comfy-Org/MiniMax-Music-3",
+    "upstream_revision": "9e364ccd290a401561091fb441ed19cd7de92550"
+  },
+  {
+    "model_path": "text_encoders/mistral_3_small_flux2_bf16.safetensors",
+    "bytes": 35584897743,
+    "sha256": "1a6271ba5e23269e7020b265d546504ef68f09cdc321b1ad07480bfc43c3a493",
+    "upstream_repo": "huihui-ai/Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated",
+    "upstream_revision": "7526a40541895942da4ad7b61611443b94f7c842",
+    "baseline": {
+      "repo": "Comfy-Org/flux2-dev",
+      "revision": "be27b9cf1b7212b3a281c2abbd9ecf6985242bb8",
+      "remote_path": "split_files/text_encoders/mistral_3_small_flux2_bf16.safetensors",
+      "sha256": "7d79902f60b1aeb3a6de2cfad02f4367b5e300a1387de3d03ac717cfa3df117c",
+      "size": 35584897447
+    }
+  },
+  {
+    "model_path": "text_encoders/qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
+    "bytes": 9471072252,
+    "sha256": "9182abae56fe05459840a86d22abd21f972061c92fce032630af680c8c5178d3",
+    "upstream_repo": "Comfy-Org/Qwen-Image-2.1",
+    "upstream_revision": "0217efd1d9c9452e84f6448903d6e21bfa171ffd",
+    "source_asset": "text_encoders/qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors"
+  },
+  {
+    "model_path": "text_encoders/qwen3vl_32b_minimax_h3_bf16.safetensors",
+    "bytes": 51506295440,
+    "sha256": "bbcd92a732e911cfafd86960e0e26aacc6efe949e02f16a9641f201c62984860",
+    "upstream_repo": "ethanfel/Qwen3-VL-32B-Ultra-Heretic-H3-ComfyUI-INT8-ConvRot",
+    "upstream_revision": "e8967f6a39ea5b4939a1aff81be3e8706490c0e8",
+    "source_asset": "qwen3vl_32b_h3_ultra_uncensored_heretic_bf16.safetensors",
+    "baseline": {
+      "repo": "Comfy-Org/MiniMax-H3",
+      "revision": "e5eb578a89295337b8ff433a035929ce0279e0b6",
+      "remote_path": "text_encoders/qwen3vl_32b_minimax_h3_bf16.safetensors",
+      "sha256": "600d567f6a9629c8574e8e7041b199bdd9c59a986afa7906910a81919610607d",
+      "size": 51506295256
+    }
+  },
+  {
+    "model_path": "text_encoders/qwen3vl_8b_bf16.safetensors",
+    "bytes": 17534334616,
+    "sha256": "68bdc82bc1b66851162ae656225e7e2068166b603db19bd5d5a3b90eb12669a9",
+    "upstream_repo": "Comfy-Org/Qwen-Image-2.1",
+    "upstream_revision": "0217efd1d9c9452e84f6448903d6e21bfa171ffd",
+    "source_asset": "text_encoders/qwen3vl_8b_bf16.safetensors"
+  },
+  {
+    "model_path": "text_encoders/qwen_0.6b_ace15.safetensors",
+    "bytes": 1191588248,
+    "sha256": "fd4590c82153b8ddb67e15a2e7aaa8afa8b83a858c8a9b82a4831063156aa7a7",
+    "upstream_repo": "Comfy-Org/ACE-Step-1.5",
+    "upstream_revision": "6707deb277e9e0907fd9c14ce6b6f1d695c6a3fc"
+  },
+  {
+    "model_path": "text_encoders/qwen_3_4b.safetensors",
+    "bytes": 8044982048,
+    "sha256": "6c671498573ac2f7a5501502ccce8d2b08ea6ca2f661c458e708f36b36edfc5a",
+    "upstream_repo": "Comfy-Org/flux2-klein",
+    "upstream_revision": "533c4cbc3d3b89af1743d9466c434e89810391c0",
+    "source_asset": "split_files/text_encoders/qwen_3_4b.safetensors"
+  },
+  {
+    "model_path": "text_encoders/qwen_4b_ace15.safetensors",
+    "bytes": 8379154232,
+    "sha256": "ffe5ffb855086c2ab55e467e9859fb01894781020a0376484dd19de166b79873",
+    "upstream_repo": "Comfy-Org/ACE-Step-1.5",
+    "upstream_revision": "6707deb277e9e0907fd9c14ce6b6f1d695c6a3fc"
+  },
+  {
+    "model_path": "text_encoders/umt5_xxl_fp16.safetensors",
+    "bytes": 11366399385,
+    "sha256": "7b8850f1961e1cf8a77cca4c964a358d303f490833c6c087d0cff4b2f99db2af",
+    "upstream_repo": "Comfy-Org/Wan-2.2",
+    "upstream_revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04"
+  },
+  {
+    "model_path": "text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "bytes": 6735906897,
+    "sha256": "c3355d30191f1f066b26d93fba017ae9809dce6c627dda5f6a66eaa651204f68",
+    "upstream_repo": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+    "upstream_revision": "dfcea77bcf258496e20c69cd84e8e8e41909bb3b"
+  },
+  {
+    "model_path": "vae/ace_1.5_vae.safetensors",
+    "bytes": 337431732,
+    "sha256": "6de92e3a862acd287e08b024ac90f0783a8635451b728721a33ff03565bcb2bb",
+    "upstream_repo": "Comfy-Org/ACE-Step-1.5",
+    "upstream_revision": "6707deb277e9e0907fd9c14ce6b6f1d695c6a3fc"
+  },
+  {
+    "model_path": "vae/flux2-vae.safetensors",
+    "bytes": 336213556,
+    "sha256": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5",
+    "upstream_repo": "Comfy-Org/flux2-dev",
+    "upstream_revision": "be27b9cf1b7212b3a281c2abbd9ecf6985242bb8",
+    "source_asset": "split_files/vae/flux2-vae.safetensors"
+  },
+  {
+    "model_path": "vae/minimax_h3_audio_vae_fp32.safetensors",
+    "bytes": 605254808,
+    "sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+    "upstream_repo": "Comfy-Org/MiniMax-H3",
+    "upstream_revision": "e5eb578a89295337b8ff433a035929ce0279e0b6",
+    "source_asset": "vae/minimax_h3_audio_vae_fp32.safetensors"
+  },
+  {
+    "model_path": "vae/minimax_h3_video_vae_fp16.safetensors",
+    "bytes": 5207808496,
+    "sha256": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+    "upstream_repo": "Comfy-Org/MiniMax-H3",
+    "upstream_revision": "e5eb578a89295337b8ff433a035929ce0279e0b6",
+    "source_asset": "vae/minimax_h3_video_vae_fp16.safetensors"
+  },
+  {
+    "model_path": "vae/minimax_music3_dav.safetensors",
+    "bytes": 216696128,
+    "sha256": "2a32155b769be01445fcc2a8663b910fc9e1751e18dc1c3ec528064512d9ef0c",
+    "upstream_repo": "Comfy-Org/MiniMax-Music-3",
+    "upstream_revision": "9e364ccd290a401561091fb441ed19cd7de92550"
+  },
+  {
+    "model_path": "vae/qwen_image_2.1_vae_bf16.safetensors",
+    "bytes": 675509688,
+    "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9",
+    "upstream_repo": "Comfy-Org/Qwen-Image-2.1",
+    "upstream_revision": "0217efd1d9c9452e84f6448903d6e21bfa171ffd",
+    "source_asset": "vae/qwen_image_2.1_vae_bf16.safetensors"
+  },
+  {
+    "model_path": "vae/wan2.2_vae.safetensors",
+    "bytes": 1409400960,
+    "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156",
+    "upstream_repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+    "upstream_revision": "8441d066add15eae8d84f42aa6d9c45417973ce6"
+  },
+  {
+    "model_path": "vae/wan_2.1_vae.safetensors",
+    "bytes": 253815318,
+    "sha256": "2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b",
+    "upstream_repo": "Comfy-Org/Wan-2.2",
+    "upstream_revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04"
+  }
+]

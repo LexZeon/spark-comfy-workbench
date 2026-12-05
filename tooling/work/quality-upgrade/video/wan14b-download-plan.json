@@ -1,0 +1,42 @@
+[
+  {
+    "name": "wan2.2_i2v_high_noise_14B_fp16.safetensors",
+    "path": "models/diffusion_models/wan2.2_i2v_high_noise_14B_fp16.safetensors",
+    "size": 28577914792,
+    "sha256": "c21c21efa368d529a982a7d89dd11d86608b5937cae9a125d0ffe5491918a100",
+    "repo": "Comfy-Org/Wan-2.2",
+    "revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
+    "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/ee6f4a40737a995bf5818954cfce6d59443b0f04/split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp16.safetensors",
+    "status": "planned"
+  },
+  {
+    "name": "wan2.2_i2v_low_noise_14B_fp16.safetensors",
+    "path": "models/diffusion_models/wan2.2_i2v_low_noise_14B_fp16.safetensors",
+    "size": 28577914792,
+    "sha256": "edb89340c8a6fbf1a70e76a839ae01eaf7d289f05ea1ebd6b1a3fc6f533826e9",
+    "repo": "Comfy-Org/Wan-2.2",
+    "revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
+    "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/ee6f4a40737a995bf5818954cfce6d59443b0f04/split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp16.safetensors",
+    "status": "planned"
+  },
+  {
+    "name": "umt5_xxl_fp16.safetensors",
+    "path": "models/text_encoders/umt5_xxl_fp16.safetensors",
+    "size": 11366399385,
+    "sha256": "7b8850f1961e1cf8a77cca4c964a358d303f490833c6c087d0cff4b2f99db2af",
+    "repo": "Comfy-Org/Wan-2.2",
+    "revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
+    "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/ee6f4a40737a995bf5818954cfce6d59443b0f04/split_files/text_encoders/umt5_xxl_fp16.safetensors",
+    "status": "planned"
+  },
+  {
+    "name": "wan_2.1_vae.safetensors",
+    "path": "models/vae/wan_2.1_vae.safetensors",
+    "size": 253815318,
+    "sha256": "2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b",
+    "repo": "Comfy-Org/Wan-2.2",
+    "revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
+    "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/ee6f4a40737a995bf5818954cfce6d59443b0f04/split_files/vae/wan_2.1_vae.safetensors",
+    "status": "planned"
+  }
+]

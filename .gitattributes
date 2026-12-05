@@ -1,0 +1,2 @@
+# Keep exact source bytes for hash-pinned build tools and Windows launchers.
+* -text
